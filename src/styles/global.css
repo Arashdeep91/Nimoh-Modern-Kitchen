@@ -86,7 +86,7 @@ a { color: inherit; }
 .hero__bg { position: absolute; inset: 0; }
 .hero__veil { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(23,63,53,.45) 0%, rgba(23,63,53,.35) 35%, rgba(15,38,32,.88) 100%); }
 .hero__content { position: relative; padding: 9rem 0 7rem; }
-.hero h1 { max-width: 14ch; text-shadow: 0 2px 30px rgba(0,0,0,.25); }
+.hero h1 { max-width: 20ch; font-size: clamp(2.6rem, 6.4vw, 5.4rem); text-shadow: 0 2px 30px rgba(0,0,0,.25); }
 .hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
 .hero__scroll { position: absolute; left: 50%; bottom: 1.6rem; translate: -50% 0; color: var(--ivory); opacity: .85; animation: bob 2.2s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(6px); } }

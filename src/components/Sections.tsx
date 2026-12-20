@@ -45,7 +45,7 @@ export function Signature({ dishes }: { dishes: Dish[] }) {
       <div className="wrap">
         <Reveal><p className="eyebrow">Featured</p><h2>Signature dishes</h2></Reveal>
         <ul className="sig__grid">
-          {featured.slice(0, 4).map((d, i) => (
+          {featured.slice(0, 5).map((d, i) => (
             <Reveal as="li" key={d.id} delay={i * 0.07} className={i === 0 ? 'sig__lead' : ''}><DishCard dish={d} large={i === 0} /></Reveal>
           ))}
         </ul>

@@ -7,7 +7,8 @@ create table public.dishes (
   is_signature boolean not null default false,
   description text not null default '',
   price_cents integer,
-  dietary text[] not null default '{}',
+  dietary text[] not null default '{}',   -- vegetarian | vegan | gluten-free
+  allergens text[] not null default '{}', -- dairy | nuts | gluten | soy | sesame
   image_url text, image_alt text,
   available boolean not null default true,
   sort_order integer not null default 0,

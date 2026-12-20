@@ -147,9 +147,10 @@ a { color: inherit; }
 .story { display: grid; gap: 3rem; align-items: center; }
 .story__media { aspect-ratio: 4 / 5; border-radius: 200px 200px var(--r) var(--r); overflow: hidden; box-shadow: var(--shadow-lg); max-width: 460px; width: 100%; margin-inline: auto; }
 @media (min-width: 900px) { .story { grid-template-columns: .9fr 1.1fr; gap: 5rem; } }
-.phil__list { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2.2rem; }
-.phil__item { display: inline-flex; align-items: center; gap: .7rem; padding: .9rem 1.5rem; border-radius: 999px; background: var(--white); box-shadow: var(--shadow); color: var(--emerald); font-weight: 600; }
-.phil__item svg { color: var(--gold-ink); }
+.phil__list { display: grid; gap: 1.2rem; margin-top: 2.2rem; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); }
+.phil__item { padding: 1.8rem; border-radius: var(--r); background: var(--white); box-shadow: var(--shadow); border-top: 3px solid var(--gold); }
+.phil__item h3 { color: var(--emerald); margin-bottom: .6rem; }
+.phil__item p { margin: 0; font-size: .96rem; opacity: .8; }
 
 /* Gallery */
 .gallery__grid { display: grid; gap: .8rem; margin-top: 2.2rem; grid-template-columns: repeat(2, 1fr); grid-auto-rows: 170px; }
@@ -196,3 +197,9 @@ a { color: inherit; }
 .footer__brand { font-family: var(--serif); font-size: 2.4rem; color: var(--ivory); margin: 0 0 .3rem; }
 .footer__legal { text-align: center; margin: 3rem 0 0; opacity: .6; font-size: .82rem; }
 @media (min-width: 800px) { .footer__grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+
+.purpose__card p { margin: .7rem 0 0; font-size: .92rem; opacity: .82; line-height: 1.5; }
+.allergens { font-size: .8rem !important; opacity: .65 !important; font-style: italic; }
+.menu__advice { margin-top: 3rem; font-size: .88rem; opacity: .75; max-width: 52rem; }
+.footer__logo { width: 190px; height: auto; margin-bottom: .6rem; }
+.hours dd { text-align: right; }

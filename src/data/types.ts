@@ -1,7 +1,8 @@
 export type CategoryId =
   | 'signature' | 'chicken' | 'lamb-beef' | 'vegetarian' | 'rice-breads' | 'sides' | 'drinks'
 
-export type DietaryTag = 'vegetarian' | 'vegan' | 'gluten-free' | 'dairy-free'
+export type DietaryTag = 'vegetarian' | 'vegan' | 'gluten-free'
+export type Allergen = 'dairy' | 'nuts' | 'gluten' | 'soy' | 'sesame'
 
 export interface Dish {
   id: string
@@ -10,10 +11,12 @@ export interface Dish {
   /** Shown in "Featured signature dishes" and the Signature menu tab. */
   signature: boolean
   description: string
-  /** AUD. `null` renders "Price in venue" until the owner enters it. */
+  /** AUD. `null` renders "Price in venue". */
   price: number | null
-  /** Only add a tag once the kitchen has confirmed it. */
+  /** Tags exactly as printed on the venue menu (V, VG, GF). */
   dietary: DietaryTag[]
+  /** "Contains …" warnings, as printed on the venue menu. */
+  allergens: Allergen[]
   /** Path under /public. Falls back to a branded tile if the file is missing. */
   image: string
   imageAlt: string

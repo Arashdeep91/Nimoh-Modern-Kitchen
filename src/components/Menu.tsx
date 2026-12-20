@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { categories, dietaryLabels } from '../data/content'
+import { allergyAdvice, categories, dietaryLabels } from '../data/content'
 import type { CategoryId, DietaryTag, Dish } from '../data/types'
 import { DishCard } from './DishCard'
 import { Icon } from './Icon'
@@ -59,8 +59,9 @@ export function Menu({ dishes }: { dishes: Dish[] }) {
           </AnimatePresence>
         </motion.ul>
         {shown.length === 0 && (
-          <p className="empty">{searching || diet.length ? 'No dishes match your search or filters.' : 'No dishes in this category yet – add them in src/data/content.ts.'}</p>
+          <p className="empty">{searching || diet.length ? 'No dishes match your search or filters.' : 'No dishes in this category yet.'}</p>
         )}
+        <p className="menu__advice"><strong>Allergy advice.</strong> {allergyAdvice}</p>
       </div>
     </section>
   )

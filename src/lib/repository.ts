@@ -22,7 +22,7 @@ export async function getDishes(): Promise<Dish[]> {
     if (error || !data?.length) return localDishes
     return data.map((r): Dish => ({
       id: r.slug, name: r.name, category: r.category, signature: r.is_signature, description: r.description,
-      price: r.price_cents == null ? null : r.price_cents / 100, dietary: r.dietary ?? [],
+      price: r.price_cents == null ? null : r.price_cents / 100, dietary: r.dietary ?? [], allergens: r.allergens ?? [],
       image: r.image_url ?? `/images/dishes/${r.slug}.jpg`, imageAlt: r.image_alt ?? r.name,
     }))
   } catch { return localDishes }

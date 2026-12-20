@@ -1,4 +1,5 @@
 import { business, philosophy, storyImage, fullAddress, mapsQuery } from '../data/content'
+import { asset } from '../lib/asset'
 import { Icon } from './Icon'
 import { Photo } from './Photo'
 import { Reveal } from './Reveal'
@@ -128,7 +129,7 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="wrap footer__grid">
-        <div><img className="footer__logo" src={business.logo} alt="Nimoh – grass fed, free range, ethically sourced" width="240" height="72" loading="lazy" /><p>{business.tagline}</p></div>
+        <div><img className="footer__logo" src={asset(business.logo)} alt="Nimoh – grass fed, free range, ethically sourced" width="240" height="72" loading="lazy" /><p>{business.tagline}</p></div>
         <div>
           <h3>Contact</h3>
           <p><a href={business.phoneHref}>{business.phone}</a></p>

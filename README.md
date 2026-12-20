@@ -16,3 +16,6 @@ npm run build    # typecheck + production build
 
 ## Backend (planned)
 `src/lib/repository.ts` is the only data boundary. Set `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` (see `.env.example`) to read dishes and reviews from Supabase; schema and RLS in `supabase/schema.sql`. Booking/ordering hooks are stubbed in `integrations`.
+
+## Publishing (GitHub Pages)
+Merge to `main`; `.github/workflows/deploy.yml` builds and deploys. One-time setup: repo **Settings → Pages → Source: GitHub Actions**. Live at `https://arashdeep91.github.io/Nimoh-Modern-Kitchen/`. For a custom domain build with `VITE_BASE=/`.

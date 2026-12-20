@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { asset } from '../lib/asset'
 
 /** Real photo when the file exists in /public; otherwise a branded botanical tile. */
 export function Photo({ src, alt, label, className = '', eager = false }: {
@@ -16,7 +17,7 @@ export function Photo({ src, alt, label, className = '', eager = false }: {
     )
   }
   return (
-    <img className={`photo ${className}`} src={src} alt={alt} loading={eager ? 'eager' : 'lazy'}
+    <img className={`photo ${className}`} src={asset(src)} alt={alt} loading={eager ? 'eager' : 'lazy'}
       decoding="async" onError={() => setFailed(true)} />
   )
 }
